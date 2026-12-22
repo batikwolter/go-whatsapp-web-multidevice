@@ -22,7 +22,7 @@ require (
 	github.com/valyala/fasthttp v1.69.0
 	go.mau.fi/libsignal v0.2.1
 	go.mau.fi/whatsmeow v0.0.0-20260416104156-3ff20cd3462a
-	golang.org/x/image v0.37.0
+	golang.org/x/image v0.41.0
 	google.golang.org/protobuf v1.36.11
 )
 
